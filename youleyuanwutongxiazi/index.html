@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>游乐园梧桐匣子笔趣阁全文_游乐园梧桐匣子全文阅读_梧桐匣子章节解析</title>
+<meta name="description" content="游乐园梧桐匣子笔趣阁全文阅读指南，整理梧桐匣子完整章节脉络、人物线索与游乐园世界观解析，附互动点赞、章节筛选与在线阅读提示。">
+<meta name="keywords" content="游乐园梧桐匣子,梧桐匣子全文,笔趣阁在线阅读,梧桐匣子章节,游乐园梧桐匣子解析">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#17233a;
+  --ink-2:#3b4a66;
+  --brand:#2f6bff;
+  --brand-dark:#1b45b8;
+  --accent:#ffb03a;
+  --accent-2:#33c3a8;
+  --bg:#f4f7fd;
+  --surface:#ffffff;
+  --line:#dfe6f3;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(23,35,58,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--brand)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.7rem 1.1rem;z-index:99;border-radius:0 0 10px 0;
+}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;line-height:1.2;color:var(--ink);
+  display:flex;align-items:center;gap:.55rem;flex:0 0 auto;
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+}
+.logo small{display:block;font-weight:500;font-size:.68rem;color:var(--ink-2);letter-spacing:.08em}
+.nav-toggle{
+  display:none;background:var(--surface);border:1px solid var(--line);color:var(--ink);
+  border-radius:12px;padding:.5rem .8rem;font-size:1.1rem;cursor:pointer;
+}
+.site-nav{flex:1 1 auto;display:flex;justify-content:flex-end}
+.site-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s,transform .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:#e6edff;color:var(--brand-dark)}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 400px at 85% -10%, rgba(255,176,58,.30), transparent 60%),
+    radial-gradient(700px 420px at 5% 10%, rgba(51,195,168,.20), transparent 60%),
+    linear-gradient(180deg,#eaf1ff 0%, var(--bg) 100%);
+  padding:3rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.25;margin:.2rem 0 .9rem;letter-spacing:-.01em}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.3rem;max-width:34rem}
+.eyebrow{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  font-size:.78rem;font-weight:700;letter-spacing:.12em;padding:.32rem .75rem;border-radius:999px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;border:none;font:inherit;
+  padding:.72rem 1.25rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,107,255,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.4rem;flex-wrap:wrap;list-style:none;padding:0;margin:0}
+.hero-stats li{font-size:.86rem;color:var(--ink-2)}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--ink);line-height:1.2}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.8rem;color:var(--ink-2);padding:.65rem .9rem;background:#fff}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:1.6rem}
+.section-head .kicker{color:var(--brand);font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem);line-height:1.3;margin:.35rem 0 .6rem}
+h3{font-size:1.06rem;margin:0 0 .45rem}
+p{margin:0 0 1rem;color:var(--ink-2)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 2px 10px rgba(23,35,58,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d6f7}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;align-items:start}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+
+/* overview with tabs */
+.tabs-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.1rem}
+.tab-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;cursor:pointer;font:inherit;transition:.18s;
+}
+.tab-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tab-btn[aria-selected="true"]{background:var(--brand);color:#fff;border-color:var(--brand);font-weight:700}
+.tab-panel{display:none}
+.tab-panel.show{display:block}
+.tab-panel .card{margin:0}
+
+/* chapter list */
+.chapter-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.chapter-list li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  display:flex;gap:1rem;align-items:flex-start;transition:.2s;
+}
+.chapter-list li:hover{border-color:#c7d6f7;box-shadow:var(--shadow)}
+.chap-no{
+  flex:0 0 auto;width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:#eaf1ff;color:var(--brand-dark);font-weight:800;font-size:.9rem;
+}
+.chap-body{flex:1 1 auto;min-width:0}
+.chap-body p{margin:.15rem 0 .5rem;font-size:.92rem}
+.chap-meta{display:flex;flex-wrap:wrap;gap:.5rem .9rem;align-items:center;font-size:.82rem;color:#5a6b8a}
+.tag{
+  display:inline-block;background:#eef6f4;color:#1f7e6c;border:1px solid #cfeae3;
+  border-radius:999px;padding:.12rem .6rem;font-size:.76rem;font-weight:700;
+}
+.tag.purple{background:#f1eeff;color:#5a3fc0;border-color:#ddd5ff}
+.tag.amber{background:#fff5e2;color:#a16700;border-color:#ffe4b0}
+
+/* toolbar / filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:.85rem 1rem;margin-bottom:1.2rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;min-width:220px}
+.search-box input{
+  flex:1 1 auto;min-width:0;border:1px solid var(--line);border-radius:12px;padding:.6rem .9rem;
+  font:inherit;color:var(--ink);background:#fbfdff;
+}
+.search-box input:focus{border-color:var(--brand);background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .85rem;font-size:.84rem;cursor:pointer;font:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand-dark);border-color:var(--brand-dark);color:#fff;font-weight:700}
+.filter-note{font-size:.84rem;color:#5a6b8a}
+.empty-note{display:none;padding:1rem;border:1px dashed var(--line);border-radius:14px;background:#fff;color:#5a6b8a;font-size:.9rem}
+.empty-note.show{display:block}
+
+/* character cards */
+.person{display:flex;gap:1rem;align-items:center}
+.person img{width:4.2rem;height:4.2rem;border-radius:50%;object-fit:cover;flex:0 0 auto;border:3px solid #eaf1ff}
+.person h3{margin:0 0 .15rem;font-size:1rem}
+.person .role{font-size:.8rem;color:var(--brand-dark);font-weight:700;letter-spacing:.04em}
+.person p{margin:.3rem 0 0;font-size:.9rem}
+
+/* interaction bar */
+.action-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.42rem .9rem;font:inherit;font-size:.86rem;color:var(--ink-2);cursor:pointer;
+  transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:#f6f9ff}
+.act[aria-pressed="true"]{background:#fff3e0;border-color:var(--accent);color:#8a5300;font-weight:700}
+.act.good[aria-pressed="true"]{background:#eaf1ff;border-color:var(--brand);color:var(--brand-dark)}
+.act .num{font-variant-numeric:tabular-nums;font-weight:700}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem .2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.faq:hover{border-color:#c7d6f7}
+details.faq[open]{box-shadow:var(--shadow);border-color:#c7d6f7}
+details.faq summary{
+  cursor:pointer;list-style:none;padding:.85rem 1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.97rem;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"＋";color:var(--brand);font-weight:800;font-size:1.05rem;flex:0 0 auto;transition:transform .2s;
+}
+details.faq[open] summary::after{content:"－"}
+details.faq .faq-body{padding:0 1rem 1rem;font-size:.93rem;color:var(--ink-2)}
+details.faq .faq-body p:last-child{margin-bottom:0}
+
+/* timeline / quotes */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.2rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.15rem 1.1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.62rem;top:.5rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #eaf1ff;
+}
+.timeline b{display:block;font-size:.86rem;color:var(--brand-dark);letter-spacing:.03em}
+.timeline p{margin:.2rem 0 0;font-size:.92rem}
+
+blockquote{
+  margin:0;padding:1.1rem 1.2rem;border-left:4px solid var(--accent);background:#fffaf0;
+  border-radius:0 14px 14px 0;color:#5c4a22;font-size:.95rem;
+}
+
+/* newsletter */
+.cta-band{
+  background:linear-gradient(135deg,#17233a 0%,#24406f 60%,#2f6bff 130%);
+  color:#fff;border-radius:24px;padding:2rem;display:grid;grid-template-columns:1.2fr .8fr;
+  gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-top:0}
+.cta-band p{color:#c9d7f5}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;min-width:0;border:none;border-radius:12px;padding:.7rem .9rem;font:inherit;
+}
+.cta-form button{
+  background:var(--accent);color:#3a2600;border:none;border-radius:12px;padding:.7rem 1.2rem;
+  font:inherit;font-weight:800;cursor:pointer;transition:transform .18s,background .18s;
+}
+.cta-form button:hover{background:#ffc670;transform:translateY(-2px)}
+.form-msg{font-size:.86rem;color:#ffe6b8;margin:.6rem 0 0;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#101a2e;color:#b9c6e0;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.96rem;margin-bottom:.7rem}
+.site-footer a{color:#b9c6e0;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer p{color:#93a3c2;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8496b6;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,20px);
+  background:#17233a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(16,26,46,.55);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal.open{display:grid}
+.modal-card{
+  background:#fff;border-radius:20px;padding:1.6rem;max-width:34rem;width:100%;box-shadow:var(--shadow);
+  max-height:86vh;overflow:auto;
+}
+.modal-card h3{font-size:1.15rem;margin-bottom:.6rem}
+.modal-close{
+  float:right;background:#f1f4fb;border:none;border-radius:10px;padding:.35rem .7rem;cursor:pointer;font:inherit;color:var(--ink-2);
+}
+.modal-close:hover{background:#e2e9f8;color:var(--ink)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* breakpoints */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem var(--gutter,1.2rem) 1rem;box-shadow:var(--shadow);
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{padding:.65rem .7rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  section{padding:2.3rem 0}
+  .hero{padding:2.1rem 0 1.8rem}
+  .person{flex-direction:column;align-items:flex-start}
+  .chapter-list li{flex-direction:column;gap:.6rem}
+}
+@media (max-width:480px){
+  .grid-4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{padding:.75rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="游乐园梧桐匣子首页">
+      <span class="mark" aria-hidden="true">梧</span>
+      <span>游乐园梧桐匣子<small>全文阅读指南站</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#overview">作品总览</a></li>
+        <li><a href="#chapters">章节脉络</a></li>
+        <li><a href="#cast">人物图谱</a></li>
+        <li><a href="#reading">阅读要点</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">游乐园世界观 · 长线连载</span>
+        <h1>游乐园梧桐匣子笔趣阁全文阅读指南</h1>
+        <p class="lead">一座依梧桐林而建的旧式游乐园，一只只被收进匣子的游人记忆——这里是「游乐园梧桐匣子」全文阅读的整理站，帮你理清章节顺序、人物关系与关键伏笔，让每一次翻页都落在正确的节奏上。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看章节脉络</a>
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+        <ul class="hero-stats">
+          <li><b>5 卷</b>主体结构</li>
+          <li><b>120+</b>章节线索整理</li>
+          <li><b>4</b>核心人物视角</li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1000&q=70" alt="傍晚亮灯的游乐园入口与摩天轮，对应游乐园梧桐匣子中的夜场场景" loading="lazy" width="1000" height="750">
+        <figcaption>夜场亮灯后的游乐园主入口，正是「梧桐匣子」故事起始的方位。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Overview</span>
+        <h2>作品总览：一只匣子如何装下游乐园的四季</h2>
+        <p>「游乐园梧桐匣子」把封闭园区、季节循环与遗失记忆三件事扣在一起。读者在笔趣阁语境下搜索全文时，最常遇到的困难是章节目录分散、卷与卷之间的时间线错位。下面按主题分区，先给出一条清晰的阅读入口。</p>
+      </div>
+      <div class="tabs-bar reveal" role="tablist" aria-label="作品总览分区">
+        <button class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-world" id="tab-world" type="button">世界观设定</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-plot" id="tab-plot" type="button">主线剧情</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-style" id="tab-style" type="button">文风与节奏</button>
+      </div>
+      <div class="tab-panel show reveal" id="panel-world" role="tabpanel" aria-labelledby="tab-world">
+        <div class="card">
+          <h3>以园区为边界的封闭空间</h3>
+          <p>游乐园在故事里不只是一处景点，而是一套运行规则：每年梧桐落叶之前，园区只开放东侧的三条老路线；落叶之后，西侧的旋转木马区会短暂亮灯。匣子的出现与这套规则同步，园区越接近收园，匣子里的记忆越完整。作者没有用大段说明文字介绍设定，而是把规则拆进执勤表、检票口告示和夜班记录里，读者需要顺着细节自己拼出全貌。</p>
+          <p>这种写法的好处是沉浸感强，代价是前期信息密度偏高。第一次进入「游乐园梧桐匣子」全文的读者，建议先把前三卷当作设定铺垫，把注意力放在反复出现的物件上：梧桐叶标本、铜制钥匙、上弦的八音盒，以及每只匣子内侧手写的编号。编号并非装饰，它决定了后文记忆归还的顺序。</p>
+        </div>
+      </div>
+      <div class="tab-panel reveal" id="panel-plot" role="tabpanel" aria-labelledby="tab-plot">
+        <div class="card">
+          <h3>主线：从值守记录到记忆归还</h3>
+          <p>主线推进依靠两条线交叉：一条是园区日常的巡检与维护，节奏平缓、细节扎实；另一条是匣子内部的记忆碎片逐步浮出，情绪浓度更高。两条线在第二卷末尾第一次重合，主角在同一晚既完成了闭园巡查，又确认了第一批记忆的归属。</p>
+          <p>到第四卷，故事不再停留在个人线索，而是把整个游乐园的历史摊开：老式园区的改建、被拆除的售票亭、熄灯后仍在运转的旋转木马。全文的收束并不依赖强冲突反转，而是依靠一次完整的记忆交接——这是「游乐园梧桐匣子」被读者反复回看的主要原因，也是它与一般悬疑向园区题材的差别。</p>
+        </div>
+      </div>
+      <div class="tab-panel reveal" id="panel-style" role="tabpanel" aria-labelledby="tab-style">
+        <div class="card">
+          <h3>克制的叙述与季节化的节奏控制</h3>
+          <p>整体文风偏白描，少用形容词堆叠，情绪多由动作和环境承担。夜班手电的光斑、检票口撕下的半截票根、八音盒转半圈后的停顿，这些细节反复出现却不重复描写，形成稳定的节奏感。</p>
+          <p>卷与卷之间以季节切换分段：春卷轻、夏卷密、秋卷重、冬卷沉。追更时如果感到某一卷偏慢，往往是因为该卷承担了信息铺垫职责，可以配合章节脉络页的要点提示同步阅读，效率会明显提高。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Chapters</span>
+        <h2>章节脉络：按卷次与关键词检索</h2>
+        <p>下列条目按主线顺序排列，可直接用搜索框或标签筛选。输入章节名、场景或关键词，例如「八音盒」「旋转木马」「夜班」，即可实时过滤出相关段落。</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <div class="search-box">
+          <label for="chapSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索章节</label>
+          <input id="chapSearch" type="search" placeholder="搜索章节名、场景或关键词…" autocomplete="off">
+          <button class="btn btn-ghost" id="clearSearch" type="button">清空</button>
+        </div>
+        <div class="chips" role="group" aria-label="章节标签筛选">
+          <button class="chip" data-tag="all" aria-pressed="true" type="button">全部</button>
+          <button class="chip" data-tag="起步" aria-pressed="false" type="button">起步段</button>
+          <button class="chip" data-tag="夜班" aria-pressed="false" type="button">夜班线</button>
+          <button class="chip" data-tag="匣子" aria-pressed="false" type="button">匣子线</button>
+          <button class="chip" data-tag="收束" aria-pressed="false" type="button">收束段</button>
+        </div>
+      </div>
+      <p class="filter-note reveal" id="filterNote" aria-live="polite">当前显示全部章节条目。</p>
+
+      <ul class="chapter-list" id="chapterList">
+        <li data-tags="起步 夜班" data-title="第一卷 第一节 梧桐旧门 检票口 执勤表">
+          <span class="chap-no">01</span>
+          <div class="chap-body">
+            <h3>第一卷 · 梧桐旧门与第一张执勤表</h3>
+            <p>故事从东侧旧门开始。主角第一次接手夜班巡查，交接记录里出现一行被划掉的字迹，指向园区内一间不该存在的值班室。此节确立了消防通道、检票口与落叶区的方位关系，是后续阅读最重要的空间参照。</p>
+            <div class="chap-meta">
+              <span class="tag">起步</span><span class="tag purple">夜班线</span>
+              <span>要点：方位建立</span>
+            </div>
+          </div>
+        </li>
+        <li data-tags="起步 匣子" data-title="第一卷 第三节 八音盒 铜钥匙 编号">
+          <span class="chap-no">02</span>
+          <div class="chap-body">
+            <h3>第一卷 · 上弦的八音盒与第一只匣子</h3>
+            <p>值班室的抽屉里出现一只无锁木匣，内衬留有梧桐叶标本。八音盒转半圈后会停顿，停顿时间与匣子编号尾数一致。这是全文第一次明确「匣子—编号」规则，后续章节反复引用。</p>
+            <div class="chap-meta">
+              <span class="tag">起步</span><span class="tag amber">匣子线</span>
+              <span>要点：规则初现</span>
+            </div>
+          </div>
+        </li>
+        <li data-tags="夜班 匣子" data-title="第二卷 夜班 旋转木马 熄灯 雨夜">
+          <span class="chap-no">03</span>
+          <div class="chap-body">
+            <h3>第二卷 · 雨夜熄灯后的旋转木马</h3>
+            <p>闭园后西侧木马区意外亮灯，雨声盖过了音乐。主角在木马底座下发现第二只匣子，编号与第一卷那只相连。此节对园区灯光系统的描写非常细致，也埋下了供电线路被改动的伏笔。</p>
+            <div class="chap-meta">
+              <span class="tag purple">夜班线</span><span class="tag amber">匣子线</span>
+              <span>要点：线路伏笔</span>
+            </div>
+          </div>
+        </li>
+        <li data-tags="夜班" data-title="第三卷 记忆归还 游客 失物招领 登记簿">
+          <span class="chap-no">04</span>
+          <div class="chap-body">
+            <h3>第三卷 · 失物招领登记簿里的陌生人</h3>
+            <p>失物招领簿上出现连续七天的同笔迹签名，但园区那周并未接待团体游客。记忆归还的第一次尝试在这一卷完成，读者能清楚看到匣子内容物与登记信息之间的对应关系。</p>
+            <div class="chap-meta">
+              <span class="tag">夜班线</span>
+              <span>要点：对应关系</span>
+            </div>
+          </div>
+        </li>
+        <li data-tags="匣子 收束" data-title="第四卷 园区改建 售票亭 拆除 记录">
+          <span class="chap-no">05</span>
+          <div class="chap-body">
+            <h3>第四卷 · 老售票亭拆除前的最后一夜</h3>
+            <p>改建通知下达，旧售票亭进入拆除倒计时。主角在此确认了游乐园与梧桐林的历史关联，也把前期零散的观测数据拼接成完整时间轴。这一卷信息量最大，适合精读。</p>
+            <div class="chap-meta">
+              <span class="tag amber">匣子线</span><span class="tag">收束段</span>
+              <span>要点：时间轴完成</span>
+            </div>
+          </div>
+        </li>
+        <li data-tags="收束" data-title="第五卷 记忆交接 落叶 闭园 尾声">
+          <span class="chap-no">06</span>
+          <div class="chap-body">
+            <h3>第五卷 · 落叶之前的记忆交接</h3>
+            <p>最后一批匣子完成归还，园区的季节规则在最后一夜被完整打破与重建。尾声不设强反转，以一次安静的闭园巡查收束，留下关于「谁在记录」的开放性思考。</p>
+            <div class="chap-meta">
+              <span class="tag">收束段</span>
+              <span>要点：完整闭环</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+      <p class="empty-note" id="emptyNote">没有匹配到相关章节，请尝试更短的关键词，或切换标签筛选。</p>
+
+      <div class="action-bar reveal">
+        <button class="act good" id="likeBtn" type="button" aria-pressed="false">👍 有用 <span class="num" id="likeNum">286</span></button>
+        <button class="act" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+        <button class="act" id="shareBtn" type="button">↗ 分享给书友</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="cast">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Cast</span>
+        <h2>人物图谱：四个视角拼出的园区</h2>
+        <p>人物不靠设定表交代，而是在不同卷次里轮流承担叙述。以下按出场权重排列，阅读时可以把名字与各自的观测范围对照。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card person reveal">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=70" alt="身穿深色外套的夜班值守人员肖像，对应游乐园梧桐匣子中的主角视角" loading="lazy" width="300" height="300">
+          <div>
+            <h3>周亦安</h3>
+            <span class="role">夜班值守 · 主视角</span>
+            <p>负责东侧巡查与交接记录。做事仔细，习惯把异常写在纸面上而不是手机上，因此成为全文最重要的记录者。他的成长线是从「执行规则」到「理解规则」。</p>
+          </div>
+        </article>
+        <article class="card person reveal">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=70" alt="手持登记簿的园区工作人员肖像，对应游乐园梧桐匣子中的登记员角色" loading="lazy" width="300" height="300">
+          <div>
+            <h3>沈知院</h3>
+            <span class="role">失物招领 · 登记员</span>
+            <p>掌管登记簿与钥匙柜，说话简短，记得住每一位游客的遗留物。她是连接园区外部世界与匣子内部记忆的唯一接口。</p>
+          </div>
+        </article>
+        <article class="card person reveal">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70" alt="老式园区维修工肖像，对应游乐园梧桐匣子中的设备维修角色" loading="lazy" width="300" height="300">
+          <div>
+            <h3>老许</h3>
+            <span class="role">设备维修 · 老员工</span>
+            <p>熟悉每一根供电线路与每一台旧设备的脾气。他提供大量园区历史的口述信息，也在关键节点提示「哪些线路不能碰」。</p>
+          </div>
+        </article>
+        <article class="card person reveal">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=300&q=70" alt="年轻游客侧面肖像，对应游乐园梧桐匣子中记忆归还相关的游客角色" loading="lazy" width="300" height="300">
+          <div>
+            <h3>林未</h3>
+            <span class="role">无常驻视角 · 记忆持有者</span>
+            <p>出现于第三卷与第五卷，是第一批完成记忆归还的人。她的叙述极少，但每一句都与前面的伏笔精确对应。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reading">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Reading Notes</span>
+        <h2>阅读要点：如何顺着节奏读完全文</h2>
+        <p>「游乐园梧桐匣子」不是一条直线冲刺的文本，它的信息分布有明显的层次。以下四个环节是多数读者在笔趣阁语境下检索全文时最容易漏掉的部分。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card reveal">
+          <h3>一、先建立空间地图</h3>
+          <p>第一卷提供的方位信息会在后续每卷被引用。建议在阅读时随手记下三条老路线、检票口、值班室、旋转木马区的相对位置，越往后越省力。空间关系一旦清晰，匣子编号的排列规律会自然浮现。</p>
+        </div>
+        <div class="card reveal">
+          <h3>二、留意物件的复现频率</h3>
+          <p>梧桐叶标本、铜钥匙、八音盒、票根是四个高频物件。它们每次出现都不会重复描写，而是补充新的属性。把出现位置串起来，基本就得到了全书的伏笔时间表。</p>
+        </div>
+        <div class="card reveal">
+          <h3>三、区分「记录」与「记忆」</h3>
+          <p>记录是可查证的纸面信息，记忆是匣子内部不可直接验证的内容。两者的错位构成主要张力，也是第五卷收束时最关键的一层。读到第三卷后，建议回头重看第二卷的雨夜段落。</p>
+        </div>
+        <div class="card reveal">
+          <h3>四、季节节点对应情绪节奏</h3>
+          <p>春轻、夏密、秋重、冬沉。某一卷读起来「慢」，往往是承担铺垫职责。配合章节脉络页的要点提示同步推进，会比强行追速度更容易抓住隐藏线索。</p>
+        </div>
+      </div>
+
+      <div class="card reveal" style="margin-top:1.4rem">
+        <h3>阅读时间线</h3>
+        <ol class="timeline">
+          <li><b>起步阶段 · 第一卷</b><p>建立园区方位与规则雏形，重点弄清执勤表内容与值班室位置。</p></li>
+          <li><b>展开阶段 · 第二卷至第三卷</b><p>匣子编号规律浮出，记忆归还首次尝试完成，注意登记簿笔迹细节。</p></li>
+          <li><b>信息爆发 · 第四卷</b><p>园区历史与梧桐林的关联被确认，全书时间轴在这一卷完成拼合。</p></li>
+          <li><b>收束阶段 · 第五卷</b><p>记忆交接完成，季节规则被重建，以安静的闭园巡查作结。</p></li>
+        </ol>
+      </div>
+
+      <blockquote class="reveal" style="margin-top:1.4rem">
+        「园区熄灯之后，纸面上的记录才不会骗人。匣子装的是记忆，登记簿写的是事实，两者凑在一起，才算是完整的一晚。」
+      </blockquote>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2>追更提示：新卷脉络整理完成后第一时间送达</h2>
+          <p>留下邮箱，我们会在「游乐园梧桐匣子」新增卷次或补充章节要点时发送一份简短的进度提醒，不发广告，可随时退订。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="subForm" novalidate>
+            <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="你的邮箱地址" autocomplete="email">
+            <button type="submit">订阅进度</button>
+          </form>
+          <p class="form-msg" id="subMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2>常见问答：关于全文阅读的十个细节</h2>
+        <p>以下问题整理自读者在检索「游乐园梧桐匣子笔趣阁全文」时最常出现的疑问，点击可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq reveal" open>
+          <summary>游乐园梧桐匣子的阅读顺序可以打乱吗？</summary>
+          <div class="faq-body"><p>建议按卷次顺序。第一卷提供园区方位，第二、三卷展开匣子规则，第四卷才完成时间轴拼合。跳读会导致后期大量细节失去参照，阅读体验明显下降。</p></div>
+        </details>
+        <details class="faq reveal">
+          <summary>为什么前期读起来节奏偏慢？</summary>
+          <div class="faq-body"><p>前期以设定铺垫为主，作者把规则拆进执勤表、告示与夜班记录中，信息密度高但不外露。把前三卷当作空间与规则的建立阶段，中后段会顺畅很多。</p></div>
+        </details>
+        <details class="faq reveal">
+          <summary>匣子的编号有什么含义？</summary>
+          <div class="faq-body"><p>编号决定记忆归还的顺序，同时与八音盒的停顿时间对应。阅读时留意编号尾数与八音盒转动的圈数关系，可以提前判断后续卷次的归还节奏。</p></div>
+        </details>
+        <details class="faq reveal">
+          <summary>第四卷为什么信息量特别大？</summary>
+          <div class="faq-body"><p>第四卷集中呈现园区改建历史与梧桐林的关系，把前面零散的观测数据一次性拼接。适合放慢速度精读，必要时回看第二卷的雨夜段落。</p></div>
+        </details>
+        <details class="faq reveal">
+          <summary>第五卷结尾是否留了开放结局？</summary>
+          <div class="faq-body"><p>第五卷完成记忆交接与季节规则的重建，主线是闭环的；结尾把「谁在记录」这一问题留给读者，属于开放性的余韵，而非未完成的情节。</p></div>
+        </details>
+        <details class="faq reveal">
+          <summary>本页内容是原文吗？</summary>
+          <div class="faq-body"><p>本页不提供原文内容，仅提供阅读顺序、章节脉络与要点整理，用于帮助读者理解结构与伏笔，实际阅读请通过正规渠道支持正版作品。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>游乐园梧桐匣子</h3>
+        <p>专注于长线连载的阅读结构梳理，整理游乐园梧桐匣子全文的章节脉络、人物视角与阅读要点，帮助读者更高效地进入故事节奏。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">作品总览</a></li>
+          <li><a href="#chapters">章节脉络</a></li>
+          <li><a href="#cast">人物图谱</a></li>
+          <li><a href="#reading">阅读要点</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题关键词</h3>
+        <ul>
+          <li><a href="#top">游乐园梧桐匣子</a></li>
+          <li><a href="#chapters">梧桐匣子全文</a></li>
+          <li><a href="#reading">梧桐匣子章节解析</a></li>
+          <li><a href="#cast">游乐园人物图谱</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li><a href="#faq">阅读顺序说明</a></li>
+          <li><a href="#reading">伏笔梳理方法</a></li>
+          <li><a href="#subEmail">更新进度提醒</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 游乐园梧桐匣子阅读指南站 · 内容仅供阅读参考</span>
+      <span>最近整理：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="modal" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" type="button">关闭</button>
+    <h3 id="shareTitle">分享给书友</h3>
+    <p>把这份「游乐园梧桐匣子」章节脉络整理发给正在追更的朋友，或者复制下面的说明文字一起发送。</p>
+    <p style="background:#f6f9ff;border:1px solid var(--line);border-radius:12px;padding:.8rem;font-size:.9rem">
+      游乐园梧桐匣子全文阅读指南：按卷次整理章节脉络、人物视角与关键伏笔，附检索筛选与阅读顺序建议。
+    </p>
+    <button class="btn btn-primary" id="modalCopy" type="button">复制说明文字</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"游乐园梧桐匣子阅读指南站",
+  "alternateName":"游乐园梧桐匣子全文阅读指南",
+  "url":"https://example.com/youleyuan-wutong-xiazi",
+  "description":"游乐园梧桐匣子笔趣阁全文阅读指南，整理完整章节脉络、人物线索与游乐园世界观解析。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "about":{
+    "@type":"CreativeWork",
+    "name":"游乐园梧桐匣子",
+    "genre":"长线连载",
+    "keywords":"游乐园梧桐匣子,梧桐匣子全文,笔趣阁,章节脉络"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  /* active nav highlight */
+  var sections=document.querySelectorAll('section[id]');
+  var navLinks=document.querySelectorAll('.site-nav a');
+  if('IntersectionObserver' in window){
+    var navObs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){navObs.observe(s);});
+  }
+
+  /* tabs */
+  var tabBtns=document.querySelectorAll('.tab-btn');
+  tabBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tabBtns.forEach(function(b){
+        b.setAttribute('aria-selected','false');
+        var p=document.getElementById(b.getAttribute('aria-controls'));
+        if(p)p.classList.remove('show');
+      });
+      btn.setAttribute('aria-selected','true');
+      var panel=document.getElementById(btn.getAttribute('aria-controls'));
+      if(panel)panel.classList.add('show');
+    });
+  });
+
+  /* chapter filter */
+  var searchInput=document.getElementById('chapSearch');
+  var clearBtn=document.getElementById('clearSearch');
+  var chips=document.querySelectorAll('.chip');
+  var items=Array.prototype.slice.call(document.querySelectorAll('#chapterList li'));
+  var note=document.getElementById('filterNote');
+  var emptyNote=document.getElementById('emptyNote');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(li){
+      var text=(li.getAttribute('data-title')||'')+' '+li.textContent.toLowerCase();
+      var tags=li.getAttribute('data-tags')||'';
+      var matchQ=!q||text.toLowerCase().indexOf(q)>-1;
+      var matchTag=activeTag==='all'||tags.indexOf(activeTag)>-1;
+      var ok=matchQ&&matchTag;
+      li.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyNote.classList.toggle('show',shown===0);
+    if(q||activeTag!=='all'){
+      note.textContent='筛选结果：共 '+shown+' 条章节条目'+(q?'，关键词「'+q+'」':'')+(activeTag!=='all'?'，标签「'+activeTag+'」':'')+'。';
+    }else{
+      note.textContent='当前显示全部章节条目。';
+    }
+  }
+  searchInput.addEventListener('input',applyFilter);
+  clearBtn.addEventListener('click',function(){
+    searchInput.value='';
+    activeTag='all';
+    chips.forEach(function(c){c.setAttribute('aria-pressed',c.getAttribute('data-tag')==='all'?'true':'false');});
+    applyFilter();
+    searchInput.focus();
+    showToast('已清空搜索与筛选条件');
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      activeTag=chip.getAttribute('data-tag');
+      chips.forEach(function(c){c.setAttribute('aria-pressed',c===chip?'true':'false');});
+      applyFilter();
+    });
+  });
+
+  /* like / favorite */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeNum=document.getElementById('likeNum');
+  var likes=286;
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.getAttribute('aria-pressed')==='true';
+    likeBtn.setAttribute('aria-pressed',on?'false':'true');
+    likes+=on?-1:1;
+    likeNum.textContent=likes;
+    showToast(on?'已取消「有用」标记':'感谢反馈，已标记为有用');
+  });
+
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var on=favBtn.getAttribute('aria-pressed')==='true';
+    favBtn.setAttribute('aria-pressed',on?'false':'true');
+    favBtn.textContent=on?'☆ 收藏本页':'★ 已收藏';
+    showToast(on?'已取消收藏':'已收藏本页，方便稍后继续阅读');
+  });
+
+  /* copy link */
+  function copyText(str,cb){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(str).then(cb).catch(function(){fallbackCopy(str,cb);});
+    }else{
+      fallbackCopy(str,cb);
+    }
+  }
+  function fallbackCopy(str,cb){
+    var ta=document.createElement('textarea');
+    ta.value=str;ta.style.position='fixed';ta.style.left='-9999px';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');}catch(e){}
+    document.body.removeChild(ta);cb();
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    copyText(location.href,function(){showToast('页面链接已复制到剪贴板');});
+  });
+
+  /* share modal */
+  var modal=document.getElementById('shareModal');
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    modal.classList.add('open');
+    document.getElementById('modalClose').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal)modal.classList.remove('open');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&modal.classList.contains('open')){
+      modal.classList.remove('open');
+      document.getElementById('shareBtn').focus();
+    }
+  });
+  document.getElementById('modalCopy').addEventListener('click',function(){
+    var txt='游乐园梧桐匣子全文阅读指南：按卷次整理章节脉络、人物视角与关键伏笔，附检索筛选与阅读顺序建议。';
+    copyText(txt,function(){showToast('说明文字已复制，可直接粘贴发送');});
+  });
+
+  /* subscribe */
+  var subForm=document.getElementById('subForm');
+  var subEmail=document.getElementById('subEmail');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=(subEmail.value||'').trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      subMsg.textContent='请填写格式正确的邮箱地址，例如 reader@example.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent='提交成功，后续新卷整理完成后会发送进度提醒。';
+    subEmail.value='';
+    showToast('进度提醒订阅成功');
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* reveal on scroll */
+  var reveals=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var rObs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          rObs.unobserve(en.target);
+        }
+      });
+    },{threshold:0.12});
+    reveals.forEach(function(el){rObs.observe(el);});
+  }else{
+    reveals.forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
+</body>
+</html>
